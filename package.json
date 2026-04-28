@@ -1,0 +1,14 @@
+{
+  "name": "secureops-ai",
+  "version": "1.0.0",
+  "description": "AI-powered cybersecurity monitoring platform for industrial OT/IoT environments",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
